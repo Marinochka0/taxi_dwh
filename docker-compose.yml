@@ -1,0 +1,28 @@
+services:
+  spark:
+    build: ./docker/spark
+    container_name: taxi_spark
+    entrypoint: ["/opt/project/docker/spark/entrypoint.sh"]
+    environment:
+      ROWS: "2000000"
+    volumes:
+      - ./data:/opt/project/data
+      - ./sql:/opt/project/sql
+      - ./etl:/opt/project/etl
+      - ./docker/spark/entrypoint.sh:/opt/project/docker/spark/entrypoint.sh:ro
+      - spark_state:/opt/project/state
+    ports: ["10000:10000"]
+  superset:
+    build: ./docker/superset
+    container_name: taxi_superset
+    depends_on: [spark]
+    environment:
+      SUPERSET_SECRET_KEY: "change-me-please-32-chars-min-xxxxxxxx"
+    ports: ["8088:8088"]
+    command: >
+      bash -c "superset db upgrade &&
+      superset fab create-admin --username admin --firstname A --lastname A --email a@a.a --password admin || true;
+      superset init &&
+      gunicorn -b 0.0.0.0:8088 --workers 2 --timeout 120 'superset.app:create_app()'"
+volumes:
+  spark_state:

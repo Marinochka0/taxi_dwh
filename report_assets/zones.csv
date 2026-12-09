@@ -1,0 +1,33 @@
+zone,borough,trips,revenue,avg_check
+JFK Airport,Queens,109179,9456445.0,86.61
+LaGuardia Airport,Queens,90919,5355622.0,58.91
+Midtown Center,Manhattan,163304,3363468.0,20.6
+Times Sq/Theatre District,Manhattan,144932,2999270.0,20.69
+Upper East Side South,Manhattan,136018,2793196.0,20.54
+Upper East Side North,Manhattan,118305,2427326.0,20.52
+Penn Station/Madison Sq West,Manhattan,99945,2059596.0,20.61
+Murray Hill,Manhattan,99449,2058224.0,20.7
+Upper West Side South,Manhattan,99208,2037966.0,20.54
+Midtown East,Manhattan,90806,1875497.0,20.65
+Clinton East,Manhattan,82004,1692470.0,20.64
+East Village,Manhattan,81507,1679687.0,20.61
+Chelsea,Manhattan,72474,1490153.0,20.56
+West Village,Manhattan,72325,1489163.0,20.59
+Greenwich Village South,Manhattan,63604,1306884.0,20.55
+Lincoln Square East,Manhattan,63465,1303946.0,20.55
+Newark Airport,EWR,21813,1283298.0,58.83
+Financial District North,Manhattan,54473,1128281.0,20.71
+Harlem,Manhattan,45613,941557.0,20.64
+Williamsburg (North Side),Brooklyn,39853,822240.0,20.63
+Long Island City/Hunters Point,Queens,36089,740323.0,20.51
+Downtown Brooklyn/MetroTech,Brooklyn,32622,667867.0,20.47
+Astoria,Queens,32330,666642.0,20.62
+Park Slope,Brooklyn,27362,565019.0,20.65
+Greenpoint,Brooklyn,25399,522560.0,20.57
+Jackson Heights,Queens,21539,446167.0,20.71
+Flushing,Queens,14335,295145.0,20.59
+Bushwick South,Brooklyn,14468,293218.0,20.27
+Crown Heights North,Brooklyn,12721,264050.0,20.76
+Mott Haven/Port Morris,Bronx,11017,228442.0,20.74
+Fordham South,Bronx,7274,146031.0,20.08
+St. George/New Brighton,Staten Island,3685,73938.0,20.06

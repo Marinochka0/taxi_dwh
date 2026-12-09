@@ -1,0 +1,67 @@
+{
+  "raw_rows": 2000000,
+  "fact_rows": 1988037,
+  "mart_rows": 18361,
+  "queries": {
+    "Q1_revenue_by_hour_borough": {
+      "raw": {
+        "median_s": 0.742,
+        "min_s": 0.662,
+        "max_s": 1.181
+      },
+      "star": {
+        "median_s": 0.476,
+        "min_s": 0.382,
+        "max_s": 0.661
+      },
+      "mart": {
+        "median_s": 0.136,
+        "min_s": 0.11,
+        "max_s": 0.165
+      },
+      "results_match": true,
+      "speedup_mart_vs_raw": 5.5,
+      "speedup_mart_vs_star": 3.5
+    },
+    "Q2_top10_zones_by_revenue": {
+      "raw": {
+        "median_s": 0.842,
+        "min_s": 0.604,
+        "max_s": 1.228
+      },
+      "star": {
+        "median_s": 0.324,
+        "min_s": 0.269,
+        "max_s": 0.465
+      },
+      "mart": {
+        "median_s": 0.1,
+        "min_s": 0.082,
+        "max_s": 0.135
+      },
+      "results_match": true,
+      "speedup_mart_vs_raw": 8.4,
+      "speedup_mart_vs_star": 3.2
+    },
+    "Q3_daily_trend": {
+      "raw": {
+        "median_s": 0.367,
+        "min_s": 0.301,
+        "max_s": 0.603
+      },
+      "star": {
+        "median_s": 0.243,
+        "min_s": 0.23,
+        "max_s": 0.274
+      },
+      "mart": {
+        "median_s": 0.052,
+        "min_s": 0.037,
+        "max_s": 0.058
+      },
+      "results_match": true,
+      "speedup_mart_vs_raw": 7.1,
+      "speedup_mart_vs_star": 4.7
+    }
+  }
+}
